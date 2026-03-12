@@ -1,0 +1,12 @@
+{
+  "name": "nova-ai-agent",
+  "version": "1.0.0",
+  "description": "NOVA — Free AI Agent powered by Groq + Llama 3.3",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
